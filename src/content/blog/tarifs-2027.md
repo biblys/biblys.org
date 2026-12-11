@@ -10,6 +10,8 @@ publishDate: 2026-09-09T09:00:00.000Z
 
 # Tarifs 2027
 
+> **Mise à jour du 11 décembre 2026 :** les nouveaux tarifs seront appliqués à partir du **1er février 2027**, et non du 1er janvier comme annoncé ci-dessous.
+
 Comme chaque année, avec le mois de septembre vient l'heure de faire le point sur l'évolution des tarifs Biblys. Les tarifs présentés ci-dessous sont applicables à partir du 1er janvier 2027. Ils ne concernent que la version "accompagnée" de Biblys : **la version open source reste et restera toujours gratuite**.
 
 ## 🚀 En bref
