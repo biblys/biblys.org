@@ -48,7 +48,7 @@ Deux options supplémentaires permettent de personnaliser les textes affichés a
 ## 💡Améliorer Biblys
 
 Cette fonctionnalité a été développée en priorité parce qu'elle était la plus populaire sur le site
-[Améliorer Biblys](https://ameliorer.biblys.cloud). N'hésitez pas à utiliser cette plateforme pour me faire part de vos
+Améliorer Biblys. N'hésitez pas à utiliser cette plateforme pour me faire part de vos
 besoins d'améliorations et voter pour les propositions qui vous paraissent les plus pertinentes !
 
 ![La plateforme Améliorer Biblys](../../assets/images/blog/encouragez-vos-clients-a-profiter-des-frais-de-port-offerts/ameliorer-biblys.png)

@@ -60,7 +60,7 @@ doté d’un moteur de recherche](https://docs.biblys.fr). J’espère que cela 
 ## Perspectives 2024
 
 À quoi peut-on s’attendre pour l’année prochaine ? Outre les trois sites actuellement en construction que j’ai déjà
-évoqués, je rappelle l’existence de la plateforme [Améliorer Biblys](https://ameliorer.biblys.cloud) où vous pouvez
+évoqués, je rappelle l’existence de la plateforme Améliorer Biblys où vous pouvez
 partager vos idées et voter celles qui vous paraissent les plus pertinentes. Elle vous permettra d’orienter le choix des
 fonctionnalités qui seront développées en priorité cette année !
 
