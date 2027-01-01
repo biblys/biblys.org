@@ -107,7 +107,7 @@ def key_figures(f, year, years, revenue, output):
     svg.label(32, 52, f"Livres vendus en {year}")
     svg.text(32, 128, number(f["paid_copies"]), 72, weight="600")
     svg.text(32, 168, f"▲ {growth:+d} % par rapport à {year - 1}", 18, GOOD, "600")
-    spark_years = [y for y in sorted(years) if y >= year - 5]
+    spark_years = [y for y in sorted(years) if year - 5 <= y <= year]
     svg.sparkline(32, 192, 436, 56, [years[y] for y in spark_years])
     svg.text(32, 268, str(spark_years[0]), 13, MUTED)
     svg.text(468, 268, str(spark_years[-1]), 13, MUTED, anchor="end")

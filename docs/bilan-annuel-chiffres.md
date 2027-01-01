@@ -43,7 +43,7 @@ Le chiffre d'affaires du chapeau et des images vient de `report:revenue` (le cac
 
 ### 3. Lire les autres chiffres sur les sites
 
-Remplacer l'année dans `scripts/bilan-stats/queries.sql` (les dates `2026-01-01`), puis, depuis le dépôt du CLI :
+Remplacer les années dans `scripts/bilan-stats/queries.sql` (début inclus `2026-01-01`, fin exclue `2027-01-01`), puis, depuis le dépôt du CLI :
 
 ```bash
 cd ~/Developer/biblys/cli
@@ -98,7 +98,7 @@ Puis passer `published` à `true`, fixer `publishDate`, formater (`npx prettier 
 | Client·es uniques       | Adresses e-mail distinctes des commandes en ligne payées                                                                         | Comptées **par site puis additionnées** : une personne qui achète sur deux sites compte deux fois. Les ventes en caisse sont exclues, faute d'identité |
 | Références au catalogue | EAN distincts des articles ayant au moins un exemplaire en stock (ni vendu, ni retourné, ni perdu) ou vendu dans l'année         | Dédoublonné entre sites. Compter toutes les fiches de la base n'aurait aucun sens : elles incluent les données bibliographiques importées              |
 | Commandes               | Commandes payées dans l'année (`order_payment_date`) et non annulées                                                             | « En ligne » = `order_type = 'web'`, « en caisse » = `'shop'`                                                                                          |
-| Panier moyen            | Montant des commandes (`order_amount`) divisé par leur nombre                                                                    | Ne comprend vraisemblablement pas les frais de port : à vérifier avant publication                                                                     |
+| Panier moyen            | Montant des commandes (`order_amount`) divisé par leur nombre                                                                    | Hors frais de port (`order_amount` additionne les prix de vente des exemplaires)                                                                       |
 | Part du numérique       | Exemplaires vendus dont l'article est de type 2 (livre numérique)                                                                | On distingue aussi les exemplaires gratuits (prix de vente à 0 €), nombreux en numérique                                                               |
 | Retraits en magasin     | Commandes en ligne dont le mode de livraison est de type `magasin`, rapportées aux seules commandes en ligne avec envoi physique | Les commandes sans livraison (numérique seul) sont exclues du dénominateur                                                                             |
 | Pays livrés             | Pays distincts des commandes en ligne livrées (hors retrait en magasin)                                                          | Les territoires d'outre-mer ont leur propre code pays (RE, GP, PF…)                                                                                    |
