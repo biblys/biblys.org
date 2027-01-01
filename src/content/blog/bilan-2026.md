@@ -38,7 +38,7 @@ logiciels de caisse.
 - il est possible de marquer un paiement comme remboursé, mais plus de le modifier ou de le supprimer ;
 - une commande est automatiquement marquée comme non payée si la somme de ses paiements ne la couvre plus.
 
-C’est un travail de longue haleine et pas vraiment spectaculaire, mais il était indispensable pour les librairies qui utilisent Biblys pour encaisser en magasin.
+C’est un travail de longue haleine et pas vraiment spectaculaire, mais il était indispensable pour les librairies qui utilisent Biblys pour encaisser en magasin. J’en parle plus en détail dans [l’article consacré à la certification des logiciels de caisse](/blog/certification-nf-525-logiciels-de-caisse/).
 
 ### Une caisse et des factures plus lisibles
 
