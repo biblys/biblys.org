@@ -16,6 +16,12 @@ La loi de finances pour 2026 a rétabli la possibilité d'auto-certification pou
 article a été mis à jour pour refléter cette évolution et corriger l'interprétation de l'exception liée à
 l'intermédiation bancaire.
 
+### Mise à jour janvier 2027
+
+Une partie des mécanismes techniques nécessaires à l'auto-certification a été livrée au cours de l'année 2026, notamment
+la signature des paiements. D'autres restent à développer et **Biblys n'est toujours ni certifié, ni auto-certifié**. Le
+détail est donné [plus bas](#où-en-est-la-mise-en-conformité-en-janvier-2027).
+
 ## Biblys est-il certifié&nbsp;?
 
 La réponse courte est non : Biblys n’est pas un logiciel de caisse certifié et il est donc, pour les professionnels
@@ -112,8 +118,9 @@ fiscale (https://bofip.impots.gouv.fr/bofip/10692-PGP.html/identifiant=BOI-LETTR
 
 L'auto-certification n'est cependant pas une simple déclaration sur l'honneur : elle engage pénalement son auteur (3 ans
 d'emprisonnement et 45 000 € d'amende en cas de fausse attestation). Elle suppose donc que le logiciel respecte
-effectivement les quatre conditions ISCA. Or Biblys n'implémente pas, aujourd'hui, les mécanismes techniques
-nécessaires — chaîne de signatures des paiements, clôtures périodiques, export fiscal.
+effectivement les quatre conditions ISCA. Or Biblys n'implémente pas encore tous les mécanismes techniques nécessaires :
+si la chaîne de signatures des paiements est en place depuis août 2026, les clôtures périodiques et l'export fiscal
+restent à développer.
 
 C'est pourquoi je travaille à intégrer ces mécanismes dans une prochaine version de Biblys, à l'issue de laquelle une
 attestation individuelle pourra être délivrée aux client·es concerné·es.
@@ -152,6 +159,30 @@ par le rétablissement de l'auto-certification, est de faire en sorte que Biblys
 
 - Une fois ces développements livrés, je serai en mesure de produire une attestation individuelle conforme au modèle
   officiel de l'administration fiscale pour les client·es qui en feront la demande.
+
+### Où en est la mise en conformité en janvier 2027&nbsp;?
+
+Plusieurs évolutions ont été livrées depuis la mise à jour d'avril :
+
+- **juin 2026 (version 3.13)** : il n'est plus possible de modifier le paiement d'une commande depuis sa page d'édition,
+  seulement d'en ajouter un ;
+- **juillet 2026 (version 3.14)** : les paiements des ventes en caisse sont enregistrés, et un remboursement crée un
+  paiement négatif lié au paiement d'origine, qui est conservé ;
+- **août 2026 (version 3.15)** : chaque nouveau paiement est signé par un hash chaîné au paiement précédent, ce qui rend
+  détectable toute modification a posteriori de son montant, de sa date ou de sa commande.
+
+Il reste à développer :
+
+- le contrôle automatique de la chaîne de signatures ;
+- les clôtures quotidiennes, mensuelles et annuelles ;
+- l'export et l'archivage des données en vue d'un contrôle fiscal.
+
+Par ailleurs, la désactivation des paiements en espèces, par virement et par chèque lorsque la gestion de la TVA est
+activée, annoncée en avril, n'est pas en place : ces moyens de paiement restent disponibles. Il revient donc à chaque
+professionnel concerné de vérifier sa situation.
+
+Tant que ces développements ne sont pas livrés, je ne peux pas produire d'attestation individuelle, et les réponses
+données plus haut restent valables pour les professionnels assujettis à la TVA.
 
 ## Quelles alternatives à Biblys&nbsp;?
 
