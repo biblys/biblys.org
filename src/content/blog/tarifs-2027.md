@@ -10,9 +10,9 @@ publishDate: 2026-09-09T09:00:00.000Z
 
 # Tarifs 2027
 
-> **Mise à jour du 11 décembre 2026 :** les nouveaux tarifs seront appliqués à partir du **1er février 2027**, et non du 1er janvier comme annoncé ci-dessous.
+> **Mise à jour du 11 décembre 2026 :** les nouveaux tarifs seront appliqués à partir du **1er février 2027**, et non du 1er janvier comme annoncé initialement.
 
-Comme chaque année, avec le mois de septembre vient l'heure de faire le point sur l'évolution des tarifs Biblys. Les tarifs présentés ci-dessous sont applicables à partir du 1er janvier 2027. Ils ne concernent que la version "accompagnée" de Biblys : **la version open source reste et restera toujours gratuite**.
+Comme chaque année, avec le mois de septembre vient l'heure de faire le point sur l'évolution des tarifs Biblys. Les tarifs présentés ci-dessous sont applicables à partir du 1er février 2027. Ils ne concernent que la version "accompagnée" de Biblys : **la version open source reste et restera toujours gratuite**.
 
 ## 🚀 En bref
 
@@ -38,7 +38,7 @@ Je reviens donc sur cette décision. **L'abonnement Biblys repasse à des tarifs
 | 3      | De 10 000 € à 50 000 €    | 50 €              |
 | 4      | Supérieur à 50 000 €      | à partir de 100 € |
 
-Le montant de l'abonnement mensuel pour une année _n_ est calculé sur le chiffre d'affaires de l'année _n-1_, il est ajusté au besoin chaque année au 1er janvier. Pour la première année, en l'absence de chiffres d'
+Le montant de l'abonnement mensuel pour une année _n_ est calculé sur le chiffre d'affaires de l'année _n-1_, il est ajusté au besoin chaque année au 1er janvier. Pour la première année, en l'absence de chiffre d'affaires de référence, un forfait est appliqué : 20 € par mois pour les structures associatives, 35 € pour les autres.
 
 Cette grille, qui reprend et formalise les paliers déjà en place avant l'expérience de l'abonnement libre, est disponible en détail sur la [page Tarifs](https://biblys.org/tarifs).
 
