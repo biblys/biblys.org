@@ -7,7 +7,7 @@ metadata:
     images:
       - url: ~/assets/images/blog/bilan-2026/cover.png
 published: true
-publishDate: 2027-01-15T08:00:00.000Z
+publishDate: 2027-01-08T08:00:00.000Z
 author: Clément Latzarus
 ---
 
